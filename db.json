@@ -1,0 +1,52 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "imageUrl": "images/products/product1.jpg",
+      "name": "Product 1",
+      "price": "10",
+      "variants": ["Variant1", "Variant2", "Variant3"],
+      "inStock": true
+    },
+    {
+      "id": "2",
+      "imageUrl": "images/products/product2.jpg",
+      "name": "Product 2",
+      "price": "20",
+      "variants": ["Variant1", "Variant2", "Variant3"],
+      "inStock": true
+    },
+    {
+      "id": "3",
+      "imageUrl": "images/products/product3.jpg",
+      "name": "Product 3",
+      "price": "30",
+      "variants": ["Variant1", "Variant2", "Variant3"],
+      "inStock": false
+    },
+    {
+      "id": "4",
+      "imageUrl": "images/products/product1.jpg",
+      "name": "Product 4",
+      "price": "10",
+      "variants": ["Variant1", "Variant2", "Variant3"],
+      "inStock": true
+    },
+    {
+      "id": "5",
+      "imageUrl": "images/products/product2.jpg",
+      "name": "Product 5",
+      "price": "20",
+      "variants": ["Variant1", "Variant2", "Variant3"],
+      "inStock": false
+    },
+    {
+      "id": "6",
+      "imageUrl": "images/products/product3.jpg",
+      "name": "Product 6",
+      "price": "30",
+      "variants": ["Variant1", "Variant2", "Variant3"],
+      "inStock": true
+    }
+  ]
+}
